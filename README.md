@@ -1,0 +1,1 @@
+# wazuh-hybrid-siem-lab
